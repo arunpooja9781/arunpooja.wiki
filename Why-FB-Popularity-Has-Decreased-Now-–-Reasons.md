@@ -1,6 +1,6 @@
 There may be an old saying, every rise incorporates a fall and it appears like that Facebook is likely to be the following entity to encounter the saying. Everyone knows about how preferred Facebook is, how it has actually been in a position to purchase other large social media companies like WhatsApp and Instagram, but several think that Facebook is setting up to get rid of its magic. Now we talk about 7 main reasons why we think Facebook’s downfall has begun.
 
-Facebook is more about news and [The Digital Cyborg](http://thedigitalcyborg.com/)
+Facebook is more about news and  <a href="http://thedigitalcyborg.com/">Guest Post Site</a>
 
 The main is always that much more information agencies are working with Facebook to offer “News”. It can be fantastic to view precisely what is going all over while in the entire world now and again, but Facebook is barely full of information articles these days. From webpages you have favored to personalized advertisements, all you see is really an countless scroller exhibiting news about things which at times you don’t have any fascination in. Before this yr, Facebook even acknowledged this and stated that it would rework how content is introduced to you personally and that it would give your folks additional priority, but in its present-day condition, it doesn’t really feel particular anymore.
 
